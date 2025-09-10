@@ -1,0 +1,15 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secret environment variables
+.env
+
+# Local Vector Database folder
+chroma_db/
+
+# VS Code settings
+.vscode/
